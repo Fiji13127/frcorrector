@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "frcorrector",
+  "version": "${version}",
+  "name": "Correcteur FR",
+  "description": "Correcteur d'orthographe francais en temps reel dans le chat Minecraft. Propose une correction, tu valides avec Tab.",
+  "authors": ["Fiji"],
+  "license": "MPL-2.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["fr.fiji.corrector.CorrectorMod"]
+  },
+  "mixins": ["frcorrector.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=1.21.6 <1.21.9",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

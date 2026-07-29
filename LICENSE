@@ -1,0 +1,19 @@
+Correcteur FR - mod Fabric
+Licence : MPL-2.0 (Mozilla Public License 2.0)
+
+Ce mod embarque le lexique etiquete genere a partir du dictionnaire
+orthographique francais de Dicollecte / Grammalecte :
+  src/main/resources/frcorrector/lexique.txt.gz
+  Copyright 2007-2018 Dicollecte contributors
+  Auteur principal : Olivier R.
+  Source : https://grammalecte.net/home.php?prj=fr
+  Licence : MPL-2.0
+
+Le script qui a servi a le generer est fourni : outils-expand-dicollecte.py
+
+La MPL 2.0 est une licence "par fichier" : les fichiers issus de Dicollecte
+restent sous MPL, mais le reste du code peut etre place sous la licence de ton
+choix. Concretement, tu peux publier ce mod sans contrainte particuliere, a
+condition de conserver cette mention et de laisser le lexique accessible.
+
+Texte complet de la licence : https://mozilla.org/MPL/2.0/
